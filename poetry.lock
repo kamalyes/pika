@@ -912,16 +912,16 @@ reference = "tsinghua"
 
 [[package]]
 name = "cos-python-sdk-v5"
-version = "1.9.45"
+version = "1.9.46"
 description = "cos-python-sdk-v5"
 optional = false
 python-versions = "*"
 groups = ["main"]
 markers = "extra == \"all\""
 files = [
-    {file = "cos_python_sdk_v5-1.9.45-py2-none-any.whl", hash = "sha256:4f396d8175dc65f3791b742e5f899cee40244efbf59d3aa37577a01cb5feb420"},
-    {file = "cos_python_sdk_v5-1.9.45-py3-none-any.whl", hash = "sha256:8f55ec2d7785a47bc3aac8ec590cedd49b7d14a82626a52b70a3ca51b304c4d5"},
-    {file = "cos_python_sdk_v5-1.9.45.tar.gz", hash = "sha256:067c87848a012751c29feb02af11ade5d4a5f5cd431e98120f4cd853fe48b34d"},
+    {file = "cos_python_sdk_v5-1.9.46-py2-none-any.whl", hash = "sha256:274d6e5d6a9270feae579030c556e66106ca4684acd9194d78a76b991ffb99e3"},
+    {file = "cos_python_sdk_v5-1.9.46-py3-none-any.whl", hash = "sha256:ca9961c7170cca79890d3c11cf022c6649c4891315e2b5f6e1c10aba92700272"},
+    {file = "cos_python_sdk_v5-1.9.46.tar.gz", hash = "sha256:d844e6c219615a807a9455fa3f97ea441ad01cfac01d5b7cdd8c987dc8a26b65"},
 ]
 
 [package.dependencies]
@@ -5226,4 +5226,4 @@ all = ["APScheduler", "Faker", "Jinja2", "PyYAML", "aiohttp", "aiomysql", "aiore
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.9,<4.0"
-content-hash = "fcf9d1369b7adb0d8efc1130811fc905b91c0e859ab992835452a8b5b507722e"
+content-hash = "0b5bd881764527a60cb3ae4e4f6623f8c55a0d91a387fcf114f53ab27ff81037"
